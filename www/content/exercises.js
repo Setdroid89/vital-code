@@ -10,7 +10,7 @@ export const exerciseSeries = [
   {
     id: "diafragmatica",
     title: "Respiración diafragmática",
-    duration: "5 min",
+    duration: "4 min",
     level: "Principiante",
     desc: "Aprende a inhalar sin elevar los hombros y a notar cómo el abdomen se expande y desciende.",
     recommendedFor: ["Estrés", "Tensión física", "Respiración acelerada"],
@@ -19,20 +19,20 @@ export const exerciseSeries = [
     steps: [
       {
         name: "Adopta una postura cómoda",
-        seconds: 60,
+        seconds: 30,
         orbMode: "awareness",
         repeatPhases: false,
         image: "assets/exercises/illustrations/postura.svg",
         imageAlt: "Ilustración de una postura cómoda y estable",
         phases: [
-          ["Prepárate", 20, "Siéntate o recuéstate con apoyo. Afloja hombros y mandíbula."],
-          ["Observa", 20, "Coloca una mano sobre el abdomen si te resulta cómodo."],
-          ["Respira naturalmente", 20, "Observa el movimiento natural del abdomen, sin forzarlo."]
+          ["Prepárate", 10, "Siéntate o recuéstate con apoyo. Afloja hombros y mandíbula."],
+          ["Observa", 5, "Coloca una mano sobre el abdomen si te resulta cómodo."],
+          ["Respira naturalmente", 15, "Observa el movimiento natural del abdomen, sin forzarlo."]
         ]
       },
       {
         name: "Respiración abdominal suave",
-        seconds: 240,
+        seconds: 210,
         orbMode: "breathing",
         repeatPhases: true,
         image: "assets/exercises/illustrations/diafragma.svg",
