@@ -1,0 +1,16 @@
+<!-- Pantalla: quick-calls. Personaliza el contenido de esta sección aquí. -->
+<section id="quick-calls" class="screen">
+        <button class="back-btn" data-page="home">← Inicio</button>
+        <div class="section-heading"><div class="eyebrow">CONTACTOS PERSONALES</div><h1>Llamar</h1><p>Guarda contactos de confianza para acceder rápidamente a su llamada cuando lo necesites.</p></div>
+        <p class="privacy-note">Los nombres y teléfonos se guardan en este navegador y no se envían a ningún servidor. El almacenamiento local no está cifrado por esta aplicación; no guardes contactos en un dispositivo compartido o público.</p>
+        <div class="quick-call-warning"><strong>En una emergencia</strong><p>Si estás en peligro inmediato, llama a SAMU 131, Carabineros 133 o a la línea correspondiente en «Ayuda». Los contactos personales no sustituyen los servicios de emergencia.</p><button type="button" class="secondary-btn" data-page="resources">Ver teléfonos de emergencia</button></div>
+        <div id="savedContactsList" class="saved-contacts-list" aria-live="polite"></div>
+        <div class="checkin-card quick-contact-form-card">
+          <h2>Agregar contacto de confianza</h2>
+          <form id="quickContactForm">
+            <div class="field-group"><label for="quickContactName">Nombre o descripción</label><input id="quickContactName" name="name" type="text" maxlength="60" placeholder="Ej. Persona de confianza" required></div>
+            <div class="field-group"><label for="quickContactPhone">Número telefónico</label><input id="quickContactPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="Ej. +56 9 1234 5678" required><small class="field-help">Ingresa el número con código de país cuando corresponda. Al llamar, el teléfono abrirá el marcador.</small></div>
+            <button type="submit" class="action-btn">Guardar contacto</button>
+          </form>
+        </div>
+      </section>

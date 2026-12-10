@@ -1,0 +1,19 @@
+<!-- Pantalla: settings. Personaliza el contenido de esta sección aquí. -->
+<section id="settings" class="screen">
+        <button class="back-btn" data-page="home">← Inicio</button>
+        <div class="section-heading"><div class="eyebrow">PREFERENCIAS Y PRIVACIDAD</div><h1>Configuración</h1><p>Personaliza la apariencia y decide qué datos agregados autorizas registrar.</p></div>
+        <div class="setting-row"><div><strong>Modo oscuro</strong><small>Reduce el brillo de la interfaz.</small></div><label class="switch"><input type="checkbox" id="themeToggle"><span></span></label></div>
+        <div class="setting-row consent-setting"><div><strong>Autorizar estadísticas de uso</strong><small>Permite registrar contadores agregados de uso y valoraciones sin guardar emociones, intensidades, teléfonos ni notas. Se sincronizan con Firebase y Supabase asociados a un identificador seudónimo de instalación.</small></div><label class="switch"><input type="checkbox" id="settingsMetricsConsent"><span></span></label></div>
+        <div id="firebaseSettingsStatus" class="firebase-status" role="status">Firebase: no configurado.</div>
+        <p class="privacy-note">Puedes retirar el consentimiento en cualquier momento. Al hacerlo, se detiene el registro y la sincronización de nuevos indicadores; los indicadores previamente guardados no se borran desde la aplicación. El historial emocional y los contactos personales permanecen únicamente en este dispositivo y no se envían a ningún servidor.</p>
+        <section class="global-indicators-card" aria-labelledby="globalIndicatorsTitle">
+          <div class="global-indicators-header">
+            <div><div class="eyebrow">DATOS AGREGADOS</div><h2 id="globalIndicatorsTitle">Indicadores del piloto</h2></div>
+            <button type="button" id="globalIndicatorsRefresh" class="secondary-btn">Actualizar</button>
+          </div>
+          <p class="global-indicators-intro">Resultados globales y anónimos de todas las instalaciones participantes. No incluyen emociones, diarios ni contactos.</p>
+          <div id="globalIndicatorsStatus" class="global-indicators-status" role="status" aria-live="polite" data-state="idle">Abre esta pantalla para consultar los indicadores.</div>
+          <div id="globalIndicatorsBody"></div>
+          <div id="globalIndicatorsMeta"></div>
+        </section>
+      </section>

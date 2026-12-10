@@ -1,0 +1,24 @@
+{
+  "name": "vital-code-2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Vital Code 2.0 - ejercicios guiados de respiración y relajación",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android",
+    "assets:generate": "capacitor-assets generate --android",
+    "android:debug": "npm run android:sync && cd android && gradlew.bat assembleDebug",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.4.3",
+    "supabase": "^3.5.0"
+  },
+  "type": "module"
+}

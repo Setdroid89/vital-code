@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t d">
+<title id="t">Respiración diafragmática</title><desc id="d">Inhala: abdomen se expande · Exhala: abdomen desciende</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8f5ef"/><stop offset="1" stop-color="#c6e5dc"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55b69d"/><stop offset="1" stop-color="#1d716b"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5c8a6"/><stop offset="1" stop-color="#d99c79"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#285b51" flood-opacity=".15"/></filter>
+</defs>
+<rect width="960" height="540" rx="34" fill="url(#bg)"/>
+<circle cx="810" cy="95" r="115" fill="#fff" opacity=".32"/>
+
+<g transform="translate(85 35)" filter="url(#shadow)">
+ <path d="M250 110 Q205 135 205 220 L205 355 Q310 405 420 355 L420 220 Q415 140 365 110Z" fill="#fff" stroke="#286e65" stroke-width="8"/>
+ <circle cx="315" cy="83" r="62" fill="url(#skin)" stroke="#9d6b55" stroke-width="5"/>
+ <path d="M250 75 Q255 8 335 18 Q390 30 380 92 Q360 50 330 53 Q285 55 250 75" fill="#263f3b"/>
+ <path d="M210 210 Q120 230 105 320 M415 210 Q505 230 520 320" fill="none" stroke="#286e65" stroke-width="28" stroke-linecap="round"/>
+ <path d="M250 215 Q315 190 380 215 L380 330 Q315 375 250 330Z" fill="#8fd2bd" opacity=".7" stroke="#2a8b7a" stroke-width="5"/>
+ <path d="M275 260 Q315 225 355 260" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+ <path d="M275 290 Q315 325 355 290" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+ <path d="M315 235 V195 M315 195 l-18 20 M315 195 l18 20" stroke="#168a77" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <path d="M315 310 V350 M315 350 l-18 -20 M315 350 l18 -20" stroke="#168a77" stroke-width="8" fill="none" stroke-linecap="round"/>
+</g>
+<g font-family="Arial" font-weight="700" fill="#17685e"><rect x="640" y="175" width="255" height="82" rx="22" fill="#fff" opacity=".9"/><text x="670" y="210" font-size="26">INHALA</text><text x="670" y="240" font-size="20">Abdomen se expande ↑</text><rect x="640" y="280" width="255" height="82" rx="22" fill="#fff" opacity=".9"/><text x="670" y="315" font-size="26">EXHALA</text><text x="670" y="345" font-size="20">Abdomen desciende ↓</text></g>
+
+<text x="48" y="465" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#174b45">Respiración diafragmática</text>
+<text x="48" y="505" font-family="Arial,sans-serif" font-size="22" fill="#426d64">Inhala: abdomen se expande · Exhala: abdomen desciende</text>
+</svg>

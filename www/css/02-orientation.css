@@ -1,0 +1,61 @@
+/* Orientación y estabilización emocional */
+.info-section-title{font-size:17px;margin:24px 0 11px;letter-spacing:-.2px}
+.second-info-title{margin-top:30px}
+.orientation-tools{display:grid;gap:14px}
+.orientation-card{background:var(--surface);border:1px solid var(--line);border-radius:19px;padding:19px;box-shadow:var(--shadow)}
+.orientation-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.orientation-icon{width:42px;height:42px;border-radius:14px;background:var(--accent2);color:var(--accent);display:grid;place-items:center;font-size:25px;font-weight:800}
+.orientation-duration{font-size:11px;font-weight:800;color:var(--accent);background:var(--accent2);padding:7px 10px;border-radius:30px}
+.orientation-label{display:inline-flex;background:var(--text);color:#fff;padding:5px 9px;border-radius:20px;font-size:10px;font-weight:800;letter-spacing:.35px;margin-bottom:9px}
+.orientation-card h2{font-size:19px;margin:0 0 9px;letter-spacing:-.35px}
+.orientation-target,.orientation-summary{font-size:13px;line-height:1.55;margin:0 0 9px;max-width:none}
+.orientation-target strong{color:var(--text)}
+.orientation-summary{margin-bottom:15px}
+.orientation-toggle{width:100%;margin-top:3px}
+.orientation-guide{margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}
+.orientation-guide h3{font-size:15px;margin:0 0 10px;color:var(--accent)}
+.orientation-guide ol{padding-left:22px;margin:0}
+.orientation-guide li{padding-left:4px;margin:0 0 11px;color:var(--text);font-size:13px;line-height:1.6}
+.guide-end{font-size:11px;border-left:3px solid var(--accent);padding-left:11px;margin-top:14px}
+.orientation-safety{margin-top:17px;padding:16px;border-radius:15px;background:var(--accent2);color:var(--text);font-size:12px;line-height:1.6}
+.orientation-safety strong{display:block;margin-bottom:4px}
+.rationale-block{padding:15px 0;border-bottom:1px solid var(--line)}
+.rationale-block:last-of-type{border-bottom:0}
+.rationale-block h3{margin-top:4px!important}
+.source-list{font-size:11px!important;margin-top:11px!important}
+.source-list a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+body.dark .orientation-label{background:#31564d;color:#e7f0eb}
+@media(max-width:520px){.orientation-card{padding:16px}.orientation-card h2{font-size:18px}}
+
+/* Guías interactivas para orientación y estabilización emocional */
+.orientation-meta{font-size:11px;color:var(--muted);font-weight:700;margin:2px 0 13px}
+.orientation-guide{margin-top:17px;padding-top:16px;border-top:1px solid var(--line)}
+.guide-panel-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:13px}
+.guide-counter{display:block;font-size:12px;color:var(--muted);font-weight:750;margin-top:5px}
+.guide-close{border:0;background:var(--surface2);color:var(--text);border-radius:20px;padding:8px 12px;font-size:11px;font-weight:750;cursor:pointer}
+.guide-progress-track{height:8px;border-radius:20px;background:var(--surface2);overflow:hidden;margin:0 0 16px}
+.guide-progress-fill{height:100%;border-radius:20px;background:var(--accent);transition:width .25s ease}
+.guide-step-card{position:relative;background:var(--surface2);border-radius:17px;padding:18px 16px 16px;margin-bottom:14px}
+.guide-step-number{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--accent);color:white;font-size:15px;font-weight:850;margin-bottom:12px}
+.guide-step-card h3{font-size:18px;line-height:1.25;margin:0 0 9px;color:var(--text)}
+.guide-step-card>p{font-size:13px;line-height:1.65;color:var(--text);max-width:none}
+.guide-action-hint{margin-top:13px;border-left:3px solid var(--accent);padding:10px 12px;background:var(--surface);border-radius:0 10px 10px 0;color:var(--text);font-size:12px;line-height:1.55}
+.guide-field{margin-top:15px}
+.guide-field label{display:block;font-size:12px;font-weight:800;margin-bottom:7px;color:var(--text)}
+.guide-field textarea{width:100%;resize:vertical;min-height:70px;border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:var(--surface);color:var(--text);font:inherit;font-size:13px;line-height:1.5;outline:none}
+.guide-field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent2)}
+.guide-field small{display:block;color:var(--muted);font-size:10px;line-height:1.45;margin-top:6px}
+.guide-navigation{display:grid;grid-template-columns:1fr 1.35fr;gap:9px}
+.guide-navigation button{min-height:44px}
+.guide-footnote,.guide-privacy{font-size:10px;line-height:1.5;text-align:center;margin:11px 4px 0;color:var(--muted)}
+.guide-privacy{font-size:9px;opacity:.85;margin-top:5px}
+.guide-complete{text-align:center;padding:17px 4px 5px}
+.guide-complete-mark{width:54px;height:54px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:var(--accent2);color:var(--accent);font-size:27px;font-weight:850}
+.guide-complete h3{font-size:19px;margin:8px 0}
+.guide-complete>p{font-size:13px;max-width:440px;margin:0 auto 17px}
+.guide-complete-actions{display:grid;gap:9px}
+.guide-complete-actions button{width:100%;min-height:44px}
+body.dark .guide-step-card{background:#243936}
+body.dark .guide-action-hint{background:#192725}
+@media(max-width:390px){.guide-step-card{padding:15px 13px}.guide-step-card h3{font-size:17px}.guide-navigation{grid-template-columns:1fr 1.2fr}}
+@media(prefers-reduced-motion:reduce){.guide-progress-fill{transition:none}}

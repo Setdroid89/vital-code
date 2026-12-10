@@ -1,0 +1,19 @@
+{
+  "name": "vital-code-functions",
+  "private": true,
+  "description": "Agregación de indicadores globales desde Cloud Firestore para Vital Code 2.0",
+  "engines": {
+    "node": "22"
+  },
+  "main": "index.js",
+  "scripts": {
+    "lint": "node --check index.js && node --check scripts/export-global-indicators.cjs",
+    "rebuild-global": "node scripts/rebuild-global-summary.cjs",
+    "export-indicators": "node scripts/export-global-indicators.cjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "firebase-admin": "^13.0.2",
+    "firebase-functions": "^6.3.2"
+  }
+}

@@ -1,0 +1,6 @@
+/* Archivo agregador CSS. Mantén el orden: las secciones posteriores pueden ampliar estilos previos. */
+@import url("css/00-foundation.css");
+@import url("css/01-home-breathing.css");
+@import url("css/02-orientation.css");
+@import url("css/03-feelings-help.css");
+@import url("css/04-records-contacts-firebase.css");

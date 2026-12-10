@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t d">
+<title id="t">Escaneo corporal</title><desc id="d">Lleva la atención de la cabeza a los pies, sin juzgar</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8f5ef"/><stop offset="1" stop-color="#c6e5dc"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55b69d"/><stop offset="1" stop-color="#1d716b"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5c8a6"/><stop offset="1" stop-color="#d99c79"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#285b51" flood-opacity=".15"/></filter>
+</defs>
+<rect width="960" height="540" rx="34" fill="url(#bg)"/>
+<circle cx="810" cy="95" r="115" fill="#fff" opacity=".32"/>
+
+<g transform="translate(250 20)" filter="url(#shadow)">
+ <circle cx="230" cy="65" r="48" fill="url(#skin)" stroke="#9d6b55" stroke-width="5"/>
+ <path d="M190 62 Q190 0 245 10 Q285 20 280 70 Q255 35 225 40Z" fill="#29433d"/>
+ <path d="M180 125 Q230 105 280 125 L315 310 L145 310Z" fill="#4c9f8d" stroke="#286e65" stroke-width="7"/>
+ <path d="M180 145 L100 250 M280 145 L360 250" stroke="#d9a07e" stroke-width="30" stroke-linecap="round"/>
+ <path d="M185 310 L165 455 M275 310 L295 455" stroke="#286e65" stroke-width="38" stroke-linecap="round"/>
+ <g fill="#f4d66e" stroke="#fff" stroke-width="4"><circle cx="230" cy="65" r="15"/><circle cx="230" cy="145" r="14"/><circle cx="230" cy="215" r="14"/><circle cx="230" cy="295" r="14"/><circle cx="165" cy="450" r="13"/><circle cx="295" cy="450" r="13"/></g>
+</g>
+<g font-family="Arial" font-size="23" font-weight="700" fill="#17685e"><text x="690" y="150">1. Rostro</text><text x="690" y="210">2. Hombros</text><text x="690" y="270">3. Pecho y abdomen</text><text x="690" y="330">4. Piernas</text><text x="690" y="390">5. Pies</text></g>
+
+<text x="48" y="465" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#174b45">Escaneo corporal</text>
+<text x="48" y="505" font-family="Arial,sans-serif" font-size="22" fill="#426d64">Lleva la atención de la cabeza a los pies, sin juzgar</text>
+</svg>

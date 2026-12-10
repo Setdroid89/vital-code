@@ -1,0 +1,19 @@
+{
+  "name": "Vital Code 2.0",
+  "short_name": "Vital Code",
+  "description": "Bienestar, respiración, relajación y herramientas de orientación emocional",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f2",
+  "theme_color": "#102b2b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

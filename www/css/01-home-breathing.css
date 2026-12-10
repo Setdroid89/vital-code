@@ -1,0 +1,48 @@
+/* Catálogo de ejercicios: imágenes y metadatos */
+.series-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin-bottom:14px;background:var(--surface2)}
+.level-tag{display:inline-flex;margin-top:10px;padding:5px 9px;border-radius:20px;background:var(--accent2);color:var(--accent);font-size:10px;font-weight:800}
+.benefits ul{margin:7px 0 0;padding-left:19px}
+.benefits li{margin:4px 0}
+.exercise-image{display:block;width:100%;height:100%;max-height:260px;object-fit:contain;border-radius:14px}
+.exercise-visual{width:100%;min-height:180px;height:220px;background:var(--surface2);border-radius:17px;display:grid;place-items:center;margin:18px 0;overflow:hidden;padding:10px}
+
+/* Mejoras de navegación, progreso y recomendaciones */
+.recommendation{font-size:12px;color:var(--muted);margin:14px 0 16px}.recommendation b{color:var(--text)}.symptom-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}.symptom-tags span{display:inline-flex;padding:6px 10px;border-radius:30px;background:var(--accent2);color:var(--accent);font-size:11px;font-weight:700}
+.progress-block{margin:12px 0 16px}.progress-caption{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted);margin-bottom:7px}.progress-track,.step-progress-track{height:7px;background:var(--surface2);border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:var(--accent);border-radius:20px;transition:width .25s ease}.step-progress-track{height:4px;margin:12px 0 4px}.step-navigation{display:flex;justify-content:space-between;gap:10px;margin-top:12px}.secondary-btn:disabled{opacity:.35;cursor:not-allowed}.exit-session{display:block;margin:14px auto 0;border:0;background:transparent;color:var(--muted);font-size:12px;text-decoration:underline;cursor:pointer;padding:8px}
+.completion-panel{text-align:center;padding:34px 22px}.completion-panel p{margin:0 auto 22px}.completion-mark{width:58px;height:58px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:var(--accent2);color:var(--accent);font-size:30px;font-weight:800}.completion-panel .secondary-btn{margin-left:8px}.subheading{font-size:16px;margin:24px 0 10px}.history-list{list-style:none;padding:0;margin:0;background:var(--surface);border:1px solid var(--line);border-radius:15px;overflow:hidden}.history-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 15px;border-bottom:1px solid var(--line);font-size:12px}.history-list li:last-child{border-bottom:0}.history-list small{display:block;color:var(--muted);margin-top:4px}.history-list li>span{color:var(--accent);font-weight:800}.empty-history{font-size:13px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:14px}.clear-history{margin-top:18px}
+
+/* Actualización visual: identidad Bienestar, orbe y contenido informativo */
+.hero h1{font-size:clamp(42px,9vw,58px);letter-spacing:-2.4px;margin:15px 0 12px}
+.hero .eyebrow{letter-spacing:1.35px;font-size:11px}
+.hero p{font-size:15px;max-width:600px}
+.series-meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.series-meta span{font-size:11px;font-weight:750;color:var(--accent);background:var(--accent2);border-radius:30px;padding:6px 10px}
+.series-image{aspect-ratio:16/8;object-fit:cover}
+.exercise-visual{height:auto;min-height:0;padding:0;background:transparent;margin:16px 0 10px;overflow:visible}
+.exercise-image{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;border-radius:17px;background:var(--surface2)}
+.orb-area{display:flex;flex-direction:column;align-items:center;padding:12px 0 6px}
+.orb-caption{font-size:10px;font-weight:850;letter-spacing:1.7px;color:var(--muted);margin:0 0 13px}
+.breath-orb{width:174px;height:174px;max-width:55vw;max-height:55vw;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;background:radial-gradient(circle at 34% 28%,#9ce8d2 0%,#45b99e 40%,#176e69 100%);box-shadow:0 0 0 10px rgba(69,185,158,.16),0 0 0 22px rgba(69,185,158,.09),inset 0 4px 20px rgba(255,255,255,.42);transform:scale(1);transition:none;will-change:transform}
+.breath-orb span{font-size:16px;font-weight:800;max-width:130px;line-height:1.2}
+.breath-orb strong{font-size:25px;margin-top:7px;font-variant-numeric:tabular-nums}
+
+
+
+.orb-hint{font-size:11px;color:var(--muted);margin-top:16px;text-align:center}
+.info-feature{display:flex;gap:15px;align-items:center;padding:19px;background:var(--text);color:white;border-radius:19px;margin-bottom:13px}
+.info-feature h2{font-size:17px;margin:0 0 5px}.info-feature p{font-size:12px;color:#d1e4dc}
+.info-symbol{width:50px;height:50px;flex:none;border-radius:16px;display:grid;place-items:center;background:#315b55;color:#d8eee4;font-size:28px}
+.info-topic{width:100%;display:flex;align-items:center;gap:13px;text-align:left;padding:18px 48px 18px 16px;position:relative;border:1px solid var(--line);border-radius:17px;background:var(--surface);color:var(--text);box-shadow:var(--shadow);cursor:pointer}
+.info-topic-icon{width:40px;height:40px;flex:none;border-radius:13px;background:var(--accent2);color:var(--accent);display:grid;place-items:center;font-size:24px}
+.info-topic b,.info-topic small{display:block}.info-topic b{font-size:14px}.info-topic small{font-size:11px;color:var(--muted);line-height:1.4;margin-top:5px}
+.info-details{margin-top:14px;padding:21px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.info-details h2{font-size:21px;margin:0 0 12px}.info-details h3{font-size:15px;margin:21px 0 7px;color:var(--accent)}
+.info-details p{font-size:13px;margin:0 0 12px;max-width:none}
+.info-note{padding:15px;background:var(--accent2);border-radius:13px;font-size:13px;line-height:1.6;margin:16px 0;color:var(--text)}
+.info-caution{font-size:11px!important;color:var(--muted)!important;border-left:3px solid var(--accent);padding-left:12px}
+body.dark .info-feature{background:#23443c}
+@media(max-width:520px){.hero h1{font-size:45px}.exercise-panel{padding:16px}.breath-orb{width:158px;height:158px}.info-details{padding:16px}}
+
+@media(prefers-reduced-motion:reduce){.breath-orb{will-change:auto}}
+
+.breath-orb[data-motion="inhale"]{box-shadow:0 0 0 14px rgba(69,185,158,.18),0 0 0 30px rgba(69,185,158,.1),inset 0 4px 20px rgba(255,255,255,.5)}

@@ -1,0 +1,115 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /pilot_metrics/{userId} {
+      function owner() {
+        return request.auth != null && request.auth.uid == userId;
+      }
+
+      function nonNegativeInt(value) {
+        return value is int && value >= 0;
+      }
+
+      function validFeedbackItem(item) {
+        return item is map
+          && item.keys().hasOnly(['positive', 'total'])
+          && item.keys().hasAll(['positive', 'total'])
+          && nonNegativeInt(item.positive)
+          && nonNegativeInt(item.total)
+          && item.positive <= item.total;
+      }
+
+      function validPayload() {
+        let metrics = request.resource.data.metrics;
+        return request.resource.data.keys().hasOnly(['uid', 'schemaVersion', 'metrics', 'updatedAt'])
+          && request.resource.data.keys().hasAll(['uid', 'schemaVersion', 'metrics', 'updatedAt'])
+          && request.resource.data.uid == userId
+          && request.resource.data.schemaVersion == 1
+          && request.resource.data.updatedAt is timestamp
+          && metrics is map
+          && metrics.keys().hasOnly([
+            'version', 'derivationLogicVersion', 'legacyDerivation', 'createdAt', 'lastSeenAt',
+            'sessionCount', 'resourcesVisits', 'resourceVisitsWithContact', 'contactsSelected',
+            'intenseCheckins', 'intenseRedirects', 'resourcesUser', 'featureUses', 'feedback'
+          ])
+          && metrics.keys().hasAll([
+            'version', 'derivationLogicVersion', 'legacyDerivation', 'createdAt', 'lastSeenAt',
+            'sessionCount', 'resourcesVisits', 'resourceVisitsWithContact', 'contactsSelected',
+            'intenseCheckins', 'intenseRedirects', 'resourcesUser', 'featureUses', 'feedback'
+          ])
+          && metrics.version == 1
+          && metrics.derivationLogicVersion == 2
+          && metrics.createdAt is string
+          && metrics.lastSeenAt is string
+          && metrics.legacyDerivation is map
+          && metrics.legacyDerivation.keys().hasOnly(['checkins', 'redirects'])
+          && metrics.legacyDerivation.keys().hasAll(['checkins', 'redirects'])
+          && nonNegativeInt(metrics.legacyDerivation.checkins)
+          && nonNegativeInt(metrics.legacyDerivation.redirects)
+          && nonNegativeInt(metrics.sessionCount)
+          && nonNegativeInt(metrics.resourcesVisits)
+          && nonNegativeInt(metrics.resourceVisitsWithContact)
+          && nonNegativeInt(metrics.contactsSelected)
+          && nonNegativeInt(metrics.intenseCheckins)
+          && nonNegativeInt(metrics.intenseRedirects)
+          && metrics.resourcesUser is bool
+          && metrics.featureUses is map
+          && metrics.featureUses.keys().hasOnly(['breathing', 'orientation', 'feelings', 'resources'])
+          && metrics.featureUses.keys().hasAll(['breathing', 'orientation', 'feelings', 'resources'])
+          && nonNegativeInt(metrics.featureUses.breathing)
+          && nonNegativeInt(metrics.featureUses.orientation)
+          && nonNegativeInt(metrics.featureUses.feelings)
+          && nonNegativeInt(metrics.featureUses.resources)
+          && metrics.feedback is map
+          && metrics.feedback.keys().hasOnly(['breathing', 'orientation', 'feelings', 'resources'])
+          && metrics.feedback.keys().hasAll(['breathing', 'orientation', 'feelings', 'resources'])
+          && validFeedbackItem(metrics.feedback.breathing)
+          && validFeedbackItem(metrics.feedback.orientation)
+          && validFeedbackItem(metrics.feedback.feelings)
+          && validFeedbackItem(metrics.feedback.resources);
+      }
+
+      // Cada instalación anónima puede leer únicamente su documento, no consultar la colección.
+      allow get: if owner();
+      allow list: if false;
+
+      allow create: if owner() && validPayload();
+
+      allow update: if owner() && validPayload()
+        && request.resource.data.metrics.sessionCount >= resource.data.metrics.sessionCount
+        && request.resource.data.metrics.resourcesVisits >= resource.data.metrics.resourcesVisits
+        && request.resource.data.metrics.resourceVisitsWithContact >= resource.data.metrics.resourceVisitsWithContact
+        && request.resource.data.metrics.contactsSelected >= resource.data.metrics.contactsSelected
+        && request.resource.data.metrics.intenseCheckins >= resource.data.metrics.intenseCheckins
+        && request.resource.data.metrics.intenseRedirects >= resource.data.metrics.intenseRedirects
+        && request.resource.data.metrics.legacyDerivation.checkins >= resource.data.metrics.legacyDerivation.checkins
+        && request.resource.data.metrics.legacyDerivation.redirects >= resource.data.metrics.legacyDerivation.redirects
+        && (!resource.data.metrics.resourcesUser || request.resource.data.metrics.resourcesUser)
+        && request.resource.data.metrics.featureUses.breathing >= resource.data.metrics.featureUses.breathing
+        && request.resource.data.metrics.featureUses.orientation >= resource.data.metrics.featureUses.orientation
+        && request.resource.data.metrics.featureUses.feelings >= resource.data.metrics.featureUses.feelings
+        && request.resource.data.metrics.featureUses.resources >= resource.data.metrics.featureUses.resources
+        && request.resource.data.metrics.feedback.breathing.positive >= resource.data.metrics.feedback.breathing.positive
+        && request.resource.data.metrics.feedback.breathing.total >= resource.data.metrics.feedback.breathing.total
+        && request.resource.data.metrics.feedback.orientation.positive >= resource.data.metrics.feedback.orientation.positive
+        && request.resource.data.metrics.feedback.orientation.total >= resource.data.metrics.feedback.orientation.total
+        && request.resource.data.metrics.feedback.feelings.positive >= resource.data.metrics.feedback.feelings.positive
+        && request.resource.data.metrics.feedback.feelings.total >= resource.data.metrics.feedback.feelings.total
+        && request.resource.data.metrics.feedback.resources.positive >= resource.data.metrics.feedback.resources.positive
+        && request.resource.data.metrics.feedback.resources.total >= resource.data.metrics.feedback.resources.total;
+
+      // No se permite borrar el documento desde el cliente.
+      allow delete: if false;
+    }
+
+    // Resumen público agregado: todos los usuarios de la app pueden leer SOLO este documento.
+    // No se exige autenticación porque el resumen no incluye UID ni datos individuales.
+    // La colección privada pilot_metrics nunca permite list.
+    // Solo Cloud Functions (Admin SDK) puede escribir public_metrics/current.
+    match /public_metrics/{summaryId} {
+      allow get: if summaryId == 'current';
+      allow list: if false;
+      allow create, update, delete: if false;
+    }
+  }
+}

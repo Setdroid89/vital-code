@@ -1,0 +1,14 @@
+node_modules/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+.DS_Store
+functions/node_modules/
+.firebase/
+.env
+.env.*
+*service-account*.json
+*adminsdk*.json
+supabase/.temp/
+supabase/.branches/

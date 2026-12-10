@@ -1,0 +1,85 @@
+/* Registro emocional y recursos de ayuda */
+main{padding-bottom:106px}
+:focus-visible{outline:3px solid #d28b22;outline-offset:3px}
+.feature-card,.action-btn,.secondary-btn,.back-btn,.call-button,.contact-number,.help-fab{min-height:48px}
+.help-fab{position:fixed;z-index:100;right:max(16px,calc((100vw - 760px)/2 + 22px));bottom:max(16px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:9px;padding:12px 20px;border:2px solid #fff;border-radius:999px;background:#a72b35;color:#fff;font:inherit;font-size:16px;font-weight:850;letter-spacing:.1px;box-shadow:0 6px 22px rgba(30,20,20,.28);cursor:pointer}
+.help-fab:hover{background:#84212b}
+.help-fab-icon{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#fff;color:#84212b;font-size:21px;line-height:1}
+.section-heading{margin:16px 0 22px}
+.checkin-card,.contact-card,.ucn-forms{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.checkin-card{padding:20px}
+.field-group{margin:0 0 21px}
+.field-group label{display:block;margin-bottom:9px;font-size:15px;font-weight:800;color:var(--text)}
+.field-group select{width:100%;min-height:52px;padding:12px 14px;border:1px solid #aabbb2;border-radius:12px;background:var(--surface);color:var(--text);font:inherit;font-size:15px}
+.field-help{display:block;margin-top:8px;color:var(--muted);font-size:12px;line-height:1.5}
+.urgent-check,.consent-label{display:flex;align-items:flex-start;gap:12px;border-radius:14px;padding:15px;margin:15px 0}
+.urgent-check{background:#fff2ef;border:1px solid #d98c83;color:#5f2020}
+.urgent-check input,.consent-label input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--accent)}
+.urgent-check strong,.urgent-check small,.consent-label strong,.consent-label small{display:block}
+.urgent-check strong,.consent-label strong{font-size:14px;line-height:1.4}
+.urgent-check small,.consent-label small{font-size:12px;line-height:1.55;margin-top:4px}
+.consent-panel{border-top:1px solid var(--line);padding-top:7px;margin-top:19px}
+.consent-label{padding:12px 0;margin:0;color:var(--text)}
+.consent-label small{color:var(--muted)}
+.submit-checkin{width:100%;margin-top:17px;font-size:15px}
+.feeling-result{margin-top:19px}
+.suggestion-result{padding:19px;border-radius:16px;background:var(--accent2);color:var(--text)}
+.suggestion-result h2{font-size:20px;margin:9px 0}
+.suggestion-result p{color:var(--text);font-size:13px;margin-bottom:15px}
+.suggestion-result button{width:100%;margin-top:8px}
+.resource-group{margin:25px 0}
+.resource-group h2{font-size:21px;letter-spacing:-.5px;margin:0 0 12px}
+.resource-intro{font-size:13px;margin-bottom:13px}
+.contact-card{padding:18px;margin:12px 0}
+.contact-card h3{font-size:18px;line-height:1.3;margin:6px 0 8px}
+.contact-card p{font-size:13px;line-height:1.6;margin-bottom:10px;max-width:none}
+.contact-category{display:block;font-size:10px;font-weight:850;letter-spacing:.9px;color:var(--accent)}
+.contact-number{display:inline-flex;align-items:center;gap:5px;margin-top:6px;color:var(--accent);font-size:18px;font-weight:900;text-decoration:underline;text-underline-offset:3px}
+.contact-detail{font-size:12px!important;color:var(--muted)!important}
+.call-button{display:inline-flex;align-items:center;justify-content:center;min-width:112px;margin-top:12px;padding:10px 18px;border-radius:13px;background:var(--accent);color:#fff;font-size:14px;font-weight:850;text-decoration:none}
+.call-button:hover{filter:brightness(.92)}
+.contact-urgent{border:2px solid #b33a3a;background:#fff8f7}
+.contact-urgent .contact-category{color:#8c2525}
+.contact-urgent .contact-number{color:#8c2525}
+.contact-urgent .call-button{background:#a72b35}
+.emergency-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.emergency-mini{margin:0}
+.emergency-mini h3{font-size:17px}
+.emergency-mini .contact-number{font-size:16px}
+.text-link{display:block;width:fit-content;margin-top:10px;color:var(--accent);font-size:13px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.secondary-call{background:#315b55}
+.ucn-forms{margin:28px 0 15px;padding:21px;border-left:5px solid var(--accent)}
+.ucn-forms h2{font-size:20px;margin:8px 0 9px}
+.ucn-forms p{font-size:13px;line-height:1.65}
+.forms-button{width:100%}
+.resource-verification{margin:18px 0;padding:14px 16px;background:var(--surface2);border-radius:13px}
+.resource-verification strong{font-size:12px}
+.resource-verification p{font-size:11px;line-height:1.55;margin-top:5px}.resource-verification details{margin-top:10px;font-size:12px}.resource-verification summary{cursor:pointer;color:var(--accent);font-weight:800;padding:6px 0}.resource-verification ul{margin:7px 0 0;padding-left:19px}.resource-verification li{margin:6px 0;line-height:1.5}.resource-verification a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.crisis-notice{margin:0 0 19px;padding:18px;border:2px solid #a72b35;border-radius:16px;background:#fff1ef;color:#571d1d}
+.crisis-notice strong{display:block;font-size:18px;margin-bottom:8px}
+.crisis-notice p{color:#571d1d;font-size:13px;line-height:1.6;max-width:none}
+.crisis-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:13px}
+.crisis-actions a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:9px;border-radius:11px;background:#8e252e;color:#fff;text-align:center;font-size:12px;font-weight:850;text-decoration:none}
+.utility-feedback{margin:18px 0 0;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.utility-feedback>strong{display:block;font-size:14px;margin-bottom:11px}
+.feedback-options{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.feedback-options button{min-height:44px;padding:9px 7px;border:1px solid var(--accent);border-radius:11px;background:var(--surface);color:var(--accent);font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.feedback-options button:hover:not(:disabled){background:var(--accent2)}
+.feedback-options button:disabled{opacity:.55;cursor:default}
+.utility-feedback small{display:block;margin-top:9px;color:var(--muted);font-size:10px;line-height:1.5}
+.feedback-thanks{margin-top:10px!important;font-size:12px!important;color:var(--accent)!important}
+.privacy-note{padding:13px 15px;background:var(--surface2);border-radius:12px;font-size:11px;line-height:1.6;margin-top:15px}
+@media(max-width:520px){
+  .help-fab{right:14px;bottom:max(14px,env(safe-area-inset-bottom));padding:12px 18px;font-size:15px}
+  .checkin-card{padding:16px}
+  .emergency-grid{grid-template-columns:1fr}
+  .crisis-actions{grid-template-columns:1fr}
+    .contact-card{padding:16px}
+}
+@media(max-width:360px){.feedback-options{grid-template-columns:1fr}}
+body.dark .contact-urgent{background:#392829;border-color:#d77b7b}
+body.dark .contact-urgent .contact-category,body.dark .contact-urgent .contact-number{color:#ffb4ad}
+body.dark .urgent-check{background:#412b2b;border-color:#8c5656;color:#ffe3df}
+body.dark .crisis-notice{background:#412b2b;border-color:#d77b7b;color:#ffe3df}
+body.dark .crisis-notice p{color:#ffe3df}
+body.dark .contact-card{background:var(--surface)}

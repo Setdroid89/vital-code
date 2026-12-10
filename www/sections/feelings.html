@@ -1,0 +1,61 @@
+<!-- Pantalla: feelings. Personaliza el contenido de esta sección aquí. -->
+<section id="feelings" class="screen">
+        <button class="back-btn" data-page="home">← Inicio</button>
+        <div class="section-heading"><div class="eyebrow">REGISTRO DEL MOMENTO</div><h1>¿Cómo te<br><em>sientes?</em></h1><p>Registra tu emoción y su intensidad. La aplicación no diagnostica: utiliza criterios explícitos para sugerir autocuidado o acercarte a ayuda humana.</p></div>
+        <div class="checkin-card">
+          <form id="feelingsForm">
+            <div class="field-group">
+              <label for="emotionSelect">1. ¿Qué emoción se acerca más a lo que sientes?</label>
+              <select id="emotionSelect" name="emotion" required>
+                <option value="" disabled selected>Selecciona una emoción</option>
+                <option value="tranquilo">Tranquilo/a</option>
+                <option value="feliz">Feliz</option>
+                <option value="motivado">Motivado/a</option>
+                <option value="cansado">Cansado/a</option>
+                <option value="estresado">Estresado/a</option>
+                <option value="ansioso">Ansioso/a</option>
+                <option value="angustiado">Angustiado/a</option>
+                <option value="triste">Triste</option>
+                <option value="frustrado">Frustrado/a</option>
+                <option value="abrumado">Abrumado/a</option>
+                <option value="enojado">Enojado/a</option>
+                <option value="otro">Otra emoción / No lo sé</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="intensitySelect">2. ¿Qué intensidad tiene ahora?</label>
+              <select id="intensitySelect" name="intensity" required>
+                <option value="" disabled selected>Selecciona la intensidad</option>
+                <option value="1">1 · Muy baja</option>
+                <option value="2">2 · Baja</option>
+                <option value="3">3 · Moderada</option>
+                <option value="4">4 · Alta</option>
+                <option value="5">5 · Muy intensa</option>
+              </select>
+              <small class="field-help">La intensidad mide cuánto sientes la emoción, no si es buena o mala. Por ejemplo, estar muy feliz (5) no se interpreta como malestar alto ni activa una derivación. «Otra emoción» tampoco activa una derivación automática solo por su intensidad.</small>
+            </div>
+            <div class="risk-criteria">
+              <h3>3. ¿Necesitas ayuda urgente?</h3>
+              <label class="urgent-check" for="suicideConcern">
+                <input type="checkbox" id="suicideConcern" name="suicideConcern">
+                <span><strong>Tengo pensamientos de suicidio o de hacerme daño.</strong><small>Se mostrará la línea de prevención del suicidio y otras opciones de apoyo inmediato.</small></span>
+              </label>
+              <label class="urgent-check" for="immediateRisk">
+                <input type="checkbox" id="immediateRisk" name="immediateRisk">
+                <span><strong>Estoy en peligro ahora o no puedo mantenerme a salvo.</strong><small>Por ejemplo, existe una emergencia médica o de seguridad inmediata.</small></span>
+              </label>
+              <small class="field-help">Marcar cualquiera de estas opciones deriva de inmediato a los teléfonos prioritarios. La aplicación no llama automáticamente: tú eliges el servicio y confirmas la llamada.</small>
+            </div>
+            <div class="daily-save-panel">
+              <label class="consent-label" for="saveDailyMood"><input type="checkbox" id="saveDailyMood"><span><strong>Guardar este registro en mi historial diario de este dispositivo (opcional).</strong><small>Se conservará una entrada por día con emoción e intensidad. No se envía a ningún servidor ni se comparte con la universidad. El almacenamiento local del navegador no está cifrado por esta aplicación: evita activarlo en equipos compartidos.</small></span></label>
+            </div>
+            <button class="action-btn submit-checkin" type="submit">Registrar y ver orientación</button>
+          </form>
+          <div id="feelingResult" class="feeling-result" hidden aria-live="polite"></div>
+        </div>
+        <section class="daily-history-section" aria-labelledby="moodHistoryTitle">
+          <div class="daily-history-heading"><div><div class="eyebrow">SEGUIMIENTO PERSONAL</div><h2 id="moodHistoryTitle">Mi registro diario</h2><p>Consulta cómo te has sentido. El historial se guarda localmente, no en la nube.</p></div><button type="button" class="text-button" id="clearMoodHistoryBtn">Borrar historial personal</button></div>
+          <div id="moodHistoryList" class="mood-history-list" aria-live="polite"></div>
+        </section>
+        <p class="footnote">Si existe peligro inmediato, no esperes a completar el registro. Utiliza el botón permanente «Llamar» o «Ayuda».</p>
+      </section>
